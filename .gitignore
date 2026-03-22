@@ -1,0 +1,29 @@
+# Python / Flask
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+*.egg-info/
+dist/
+build/
+
+# Environment variables
+.env
+
+# Editors
+.vscode/
+.idea/
+
+# Frontend
+frontend/node_modules/
+frontend/build/
+
+# Temporary / OS
+.DS_Store
+Thumbs.db
+
+# Local scripts
+*.bat
+check_gdacs.py
+check_models.py
+download_git.py
